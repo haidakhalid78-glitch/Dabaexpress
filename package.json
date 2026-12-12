@@ -1,13 +1,16 @@
 {
   "name": "dabaexpress",
-  "version": "1.0.0",
-  "description": "L'app qui vous sert tout a tous moment",
-  "main": "server.js",
+  "version": "1.1.0",
+  "description": "Générateur de demande de commande WhatsApp pour commerces locaux",
   "type": "module",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "express": "^4.19.2"
+    "express": "^4.21.2"
   }
 }
