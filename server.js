@@ -1,14 +1,12 @@
 import express from 'express';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const port = Number(process.env.PORT || 3000);
+const root = path.dirname(fileURLToPath(import.meta.url));
 
-app.use(express.json());
-
-app.get('/', (req, res) => {
-  res.send('Dabaexpress API is running!');
-});
-
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-});
+app.disable('x-powered-by');
+app.get('/healthz', (_req, res) => res.json({ status: 'ok' }));
+app.get('/', (_req, res) => res.sendFile(path.join(root, 'index.html')));
+app.listen(port, () => console.log(`DabaExpress running on port ${port}`));
