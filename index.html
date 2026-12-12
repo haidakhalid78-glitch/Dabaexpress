@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DabaExpress aide les commerces à recevoir des commandes via WhatsApp, sans compte ni base de données.">
+<title>DabaExpress — Commande WhatsApp</title>
+<style>
+:root{color-scheme:light;--ink:#102a25;--muted:#60756f;--green:#0b8f69;--bg:#f3faf6;--line:#d4e6dc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{width:min(760px,calc(100% - 28px));margin:38px auto}.hero{text-align:center;margin-bottom:24px}.hero h1{font-size:clamp(2rem,6vw,3rem);margin:8px 0;color:var(--green)}.hero p{color:var(--muted)}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 12px 30px #0b8f6910}
+label{display:block;font-weight:650;margin:14px 0 6px}input,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}textarea{min-height:90px;resize:vertical}
+button{width:100%;padding:13px;border:0;border-radius:10px;background:var(--green);color:white;font-weight:750;font-size:1rem;margin-top:18px;cursor:pointer}
+.hint,.foot{color:var(--muted);font-size:13px}.result{display:none;background:#e8f7ef;border:1px solid #b7e4ca;border-radius:12px;padding:14px;margin-top:16px;overflow-wrap:anywhere}
+</style></head><body><main>
+<header class="hero"><div>📦 LIVRAISON & COMMERCE LOCAL</div><h1>DabaExpress</h1><p>Préparez une demande de commande et envoyez-la directement au commerce sur WhatsApp.</p></header>
+<section class="card"><form id="orderForm">
+<label for="shopPhone">Numéro WhatsApp du commerce (format international, chiffres uniquement)</label>
+<input id="shopPhone" inputmode="numeric" maxlength="15" placeholder="Ex. 2126XXXXXXXX" required>
+<p class="hint">Le numéro doit appartenir au commerçant que vous contactez.</p>
+<label for="customer">Votre prénom (facultatif)</label><input id="customer" maxlength="60" placeholder="Prénom">
+<label for="address">Adresse ou quartier de livraison</label><input id="address" maxlength="180" placeholder="Quartier, ville, repère..." required>
+<label for="items">Articles et quantités</label><textarea id="items" maxlength="1000" placeholder="2 pains, 1 litre de lait..." required></textarea>
+<label for="notes">Instructions supplémentaires (facultatif)</label><textarea id="notes" maxlength="500" placeholder="Heure souhaitée, précision..."></textarea>
+<button type="submit">Préparer la commande sur WhatsApp</button></form>
+<div id="result" class="result" aria-live="polite"></div></section>
+<p class="foot">DabaExpress ne vend, ne transporte et ne facture aucun produit. La commande est envoyée au numéro choisi par l'utilisateur. Vérifiez le commerçant, le prix, la livraison et les conditions directement avec lui. Aucune donnée n'est enregistrée par cette page.</p>
+</main>
+<script>
+document.getElementById('orderForm').addEventListener('submit',(event)=>{
+ event.preventDefault();
+ const phone=document.getElementById('shopPhone').value.replace(/\D/g,'');
+ const customer=document.getElementById('customer').value.trim();
+ const address=document.getElementById('address').value.trim();
+ const items=document.getElementById('items').value.trim();
+ const notes=document.getElementById('notes').value.trim();
+ if(!/^\d{8,15}$/.test(phone)){alert('Vérifiez le numéro international WhatsApp.');return;}
+ const lines=['Bonjour, je souhaite préparer cette commande :',items,'Adresse / quartier : '+address];
+ if(customer) lines.push('Nom : '+customer);
+ if(notes) lines.push('Instructions : '+notes);
+ lines.push('Merci de confirmer le prix et la disponibilité avant validation.');
+ const url='https://wa.me/'+phone+'?text='+encodeURIComponent(lines.join('\n'));
+ const result=document.getElementById('result');
+ result.textContent='Votre message est prêt. WhatsApp va s’ouvrir pour vous permettre de vérifier et envoyer la commande.';
+ result.style.display='block';window.open(url,'_blank','noopener,noreferrer');
+});
+</script></body></html>
