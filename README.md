@@ -25,8 +25,12 @@ Open `http://localhost:3000`.
 
 DabaExpress is a message builder, not a delivery company or marketplace. It does not accept payments, confirm inventory, calculate delivery fees, assign couriers, or guarantee delivery. The customer must verify the business number, price, and terms directly with the merchant.
 
-## Monetization path
+## Merchant offer and lead capture
 
-Offer local shops a paid setup/customization service: branded order page, product list, delivery zones, and a WhatsApp message template. Validate with a few merchants before quoting a price. A payment link, merchant onboarding, and operational delivery network are not currently configured.
+A merchant-facing page is available at `/business.html`. It presents a pilot setup offer at 199 DH and includes a Netlify Forms enquiry form (`demande-demo-dabaexpress`). Form submissions are expected to appear in the Netlify project dashboard after a successful deploy with form detection enabled; this must be verified in Netlify. Email notifications are not configured by this repository.
 
-No sales or payment have been recorded by this repository.
+The 199 DH offer is limited to a branded single-page setup, up to 10 merchant-provided products/services, WhatsApp enquiry flow, publication on an available free Netlify subdomain, and one minor correction round. Custom domains, paid services, online payments, inventory, delivery, ads, and ongoing maintenance are excluded.
+
+## Monetization status
+
+The sales page and enquiry capture are prepared. No merchant has yet been acquired, no payment link is configured, and no sales or payment have been recorded.
