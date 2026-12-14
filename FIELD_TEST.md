@@ -37,4 +37,4 @@ Proceed only if at least 2 of the first 5 qualified merchants describe a concret
 - Do not publish any shop name, logo, phone number, menu or product photos without permission.
 - Do not claim that the tool increases sales.
 - Confirm the merchant's own WhatsApp number and test a sample order with their permission.
-- No payment method or checkout link is configured yet.
+- A PayPal checkout link for the installation offer is now present in the repository (18 EUR fixed checkout amount; 199 DH shown as the indicative local offer). Verify the deployed page and PayPal receipt before treating a payment as completed. No merchant has been contacted through this test and no sale is confirmed.
