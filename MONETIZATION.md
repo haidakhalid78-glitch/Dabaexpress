@@ -16,4 +16,4 @@ Start with three independent local merchants (snack/café, grocery, boutique). D
 No delivery operations, inventory, online card processing, guaranteed orders, paid domain, advertising, or ongoing maintenance in the pilot price.
 
 ## Payment and status
-A sales page and Netlify Forms enquiry form are present in the project. Verify form detection and submissions in Netlify. A live payment button must be tested on the deployed site before describing checkout as active. No sales are confirmed by this repository.
+A sales page and Netlify Forms enquiry form are present in the project. Verify form detection and submissions in Netlify. A PayPal checkout link is now present in `index.html`, `business.html`, and `payment.html`, with a fixed checkout amount of 18 EUR. The merchant-facing offer is shown as 199 DH (indicative equivalent). Verify the live Netlify deployment and confirm any receipt in PayPal before treating checkout as live or a sale as completed. No sales are confirmed by this repository.
