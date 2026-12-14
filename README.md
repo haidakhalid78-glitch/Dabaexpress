@@ -7,7 +7,7 @@ DabaExpress is a mobile-friendly tool that helps a customer prepare an order mes
 - Customer enters the shop's international WhatsApp number.
 - Adds items, quantities, delivery area, and optional notes.
 - Generates a formatted message and opens the official WhatsApp click-to-chat URL.
-- No account, database, API key, or payment integration.
+- No account or database is required for customer order-message preparation. A separate PayPal payment link is used for the merchant installation offer; it does not process customer product orders.
 - The page does not store submitted information.
 
 ## Run locally
@@ -33,4 +33,4 @@ The 199 DH offer is limited to a branded single-page setup, up to 10 merchant-pr
 
 ## Monetization status
 
-The sales page and enquiry capture are prepared. No merchant has yet been acquired, no payment link is configured, and no sales or payment have been recorded.
+The sales page, Netlify Forms enquiry form, and PayPal checkout link are present in the repository. The installation offer is described as 199 DH with a fixed PayPal checkout amount of 18 EUR. Production deployment, form submissions, and payment receipts must be verified in their respective dashboards. Repository contents alone do not prove a live deployment, acquired merchant, sale, or received payment.
