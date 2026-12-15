@@ -12,11 +12,11 @@ button{width:100%;padding:13px;border:0;border-radius:10px;background:var(--gree
 .hint,.foot{color:var(--muted);font-size:13px}.result{display:none;background:#e8f7ef;border:1px solid #b7e4ca;border-radius:12px;padding:14px;margin-top:16px;overflow-wrap:anywhere}
 </style></head><body>
 <main>
-<nav style="display:flex;justify-content:flex-end;margin:18px auto;width:min(760px,calc(100% - 28px))"><a href="/business.html" style="color:#0b8f69;font-weight:750;text-decoration:none">Vous êtes commerçant ? Découvrir notre offre →</a></nav>
+<nav style="display:flex;justify-content:flex-end;margin:18px auto;width:min(760px,calc(100% - 28px))"><a href="#offre" style="color:#0b8f69;font-weight:750;text-decoration:none">Vous êtes commerçant ? Découvrir notre offre →</a></nav>
 <section style="width:min(760px,calc(100% - 28px));margin:0 auto 22px;background:#e8f7ef;border:1px solid #b7e4ca;border-radius:14px;padding:16px;text-align:center">
 <strong>Vous êtes commerçant ? Faites installer votre mini-site WhatsApp.</strong>
 <p style="margin:6px 0 12px;color:#45665b">Offre pilote : 199 DH (paiement PayPal fixé à 18 €).</p>
-<a href="/business.html" style="display:inline-block;background:#0b8f69;color:#fff;text-decoration:none;font-weight:750;padding:11px 16px;border-radius:9px;margin:4px">Voir l'offre et demander une démo</a>
+<a href="#offre" style="display:inline-block;background:#0b8f69;color:#fff;text-decoration:none;font-weight:750;padding:11px 16px;border-radius:9px;margin:4px">Voir l'offre et demander une démo</a>
 <a href="https://www.paypal.com/ncp/payment/AXM8E7NNWD57Y" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#073b75;color:#fff;text-decoration:none;font-weight:750;padding:11px 16px;border-radius:9px;margin:4px">Payer l'installation — 18 €</a>
 </section>
 <header class="hero"><div>📦 LIVRAISON & COMMERCE LOCAL</div><h1>DabaExpress</h1><p>Préparez une demande de commande et envoyez-la directement au commerce sur WhatsApp.</p></header>
@@ -30,6 +30,32 @@ button{width:100%;padding:13px;border:0;border-radius:10px;background:var(--gree
 <label for="notes">Instructions supplémentaires (facultatif)</label><textarea id="notes" maxlength="500" placeholder="Heure souhaitée, précision..."></textarea>
 <button type="submit">Préparer la commande sur WhatsApp</button></form>
 <div id="result" class="result" aria-live="polite"></div></section>
+
+<section id="offre" class="card" style="margin-top:24px">
+<h2 style="color:var(--green);margin-top:0">Offre commerçant DabaExpress</h2>
+<p>Un mini-site mobile personnalisé pour recevoir des demandes de commande directement sur WhatsApp.</p>
+<p><strong>Installation pilote : 199 DH — paiement unique.</strong> Le lien PayPal ci-dessous est fixé à 18 €.</p>
+<ul>
+<li>Personnalisation avec le nom et les couleurs du commerce.</li>
+<li>Jusqu'à 10 produits ou services fournis par le commerçant.</li>
+<li>Formulaire de demande et bouton WhatsApp.</li>
+<li>Publication sur une adresse Netlify gratuite disponible.</li>
+<li>Une série de corrections mineures après validation.</li>
+</ul>
+<p><a href="https://www.paypal.com/ncp/payment/AXM8E7NNWD57Y" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#ffc857;color:#172b24;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:10px">Payer l'installation avec PayPal — 18 €</a></p>
+<p class="hint">Le paiement de l'installation est distinct des commandes des clients. Vérifiez le montant et la devise affichés sur PayPal avant de confirmer.</p>
+<h3>Demander une démo gratuite</h3>
+<form name="demande-demo-dabaexpress" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="demande-demo-dabaexpress">
+<p hidden><label>Ne pas remplir : <input name="bot-field"></label></p>
+<label for="offer-shop">Nom du commerce</label><input id="offer-shop" name="commerce" maxlength="100" required>
+<label for="offer-city">Ville</label><input id="offer-city" name="ville" maxlength="80" required>
+<label for="offer-contact">WhatsApp (format international)</label><input id="offer-contact" name="whatsapp" inputmode="tel" maxlength="25" placeholder="+212..." required>
+<button type="submit">Envoyer ma demande de démo</button>
+</form>
+<p class="hint">DabaExpress prépare les demandes et ouvre WhatsApp. Il ne confirme pas les stocks, les prix ni la livraison.</p>
+</section>
+
 <p class="foot">DabaExpress ne vend, ne transporte et ne facture aucun produit. La commande est envoyée au numéro choisi par l'utilisateur. Vérifiez le commerçant, le prix, la livraison et les conditions directement avec lui. Aucune donnée n'est enregistrée par cette page.</p>
 </main>
 <script>
