@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DabaExpress Autonomous — Console</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7fb;--ink:#17243a;--muted:#617087;--line:#dce4ef;--green:#087f5b;--blue:#2459a6;--amber:#a65b00;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+header{background:#102b27;color:#fff;padding:24px 18px}header .wrap,main{max-width:1100px;margin:auto}h1{margin:0 0 5px;font-size:clamp(24px,4vw,34px)}header p{margin:0;color:#d1e6df}
+main{padding:20px 14px 50px}.notice{background:#fff8e8;border:1px solid #f0d9a7;border-radius:12px;padding:13px 15px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 4px 16px #14233b08}
+.card h2{font-size:17px;margin:0 0 10px}.metric{font-size:27px;font-weight:800}.muted,.small{color:var(--muted)}.small{font-size:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs button,.btn{border:0;border-radius:9px;padding:10px 13px;background:var(--green);color:#fff;font-weight:700;cursor:pointer}.tabs button{background:#e5edf5;color:#253b56}.tabs button.active{background:#102b27;color:#fff}
+input,select,textarea{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--ink)}label{display:block;font-weight:650;margin:10px 0 5px}
+button.secondary{background:#e8eef5;color:#253b56}button.danger{background:#fff0ee;color:var(--red)}button:disabled{opacity:.5;cursor:not-allowed}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:12px;text-transform:uppercase}
+.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:#e8eef5;font-size:12px;font-weight:700}.good{background:#e4f5ec;color:#087f5b}.warn{background:#fff2d8;color:#8a4b00}.bad{background:#ffebe9;color:#b42318}
+.panel{display:none}.panel.active{display:block}.agent{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}.agent:last-child{border:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7fb;padding:12px;border-radius:9px;font:13px/1.5 ui-monospace,monospace}
+footer{margin-top:22px;color:var(--muted);font-size:12px}
+@media(max-width:620px){table{display:block;overflow-x:auto;white-space:nowrap}.actions .btn{flex:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>DabaExpress Autonomous</h1><p>Console opérationnelle • 6 agents spécialisés • validation humaine obligatoire</p></div></header>
+<main>
+<div class="notice"><strong>Mode sécurisé / zéro coût.</strong> Cette console fonctionne dans ce navigateur et conserve les données sur cet appareil. Aucun message n'est envoyé, aucun paiement n'est vérifié automatiquement et aucune page client n'est publiée. N'y stockez aucun mot de passe, secret ou donnée bancaire. Exportez régulièrement une sauvegarde.</div>
+<section class="grid" aria-label="Indicateurs">
+<div class="card"><div class="small">Prospects enregistrés</div><div class="metric" id="mLeads">0</div></div>
+<div class="card"><div class="small">Prospects qualifiés</div><div class="metric" id="mQualified">0</div></div>
+<div class="card"><div class="small">Paiements à vérifier</div><div class="metric" id="mPayments">0</div></div>
+<div class="card"><div class="small">Revenus confirmés</div><div class="metric" id="mRevenue">0 DH</div></div>
+</section>
+<nav class="tabs" aria-label="Sections">
+<button class="active" data-tab="overview">Agents</button><button data-tab="leads">Prospection</button><button data-tab="payments">Paiements</button><button data-tab="delivery">Production & QA</button><button data-tab="backup">Sauvegarde</button>
+</nav>
+<section id="overview" class="panel active">
+<div class="card"><h2>Centre de contrôle des agents</h2>
+<div class="agent"><div><strong>01 · Agent Prospection</strong><div class="small">Enregistre les commerces que tu as identifiés et centralise leurs informations publiques.</div></div><span class="badge good">Actif local</span></div>
+<div class="agent"><div><strong>02 · Agent Qualification</strong><div class="small">Attribue un score transparent selon le besoin, la présence en ligne et le canal de contact autorisé.</div></div><span class="badge good">Actif local</span></div>
+<div class="agent"><div><strong>03 · Agent Commercial</strong><div class="small">Prépare un message personnalisé en français ou darija. L'envoi reste manuel.</div></div><span class="badge good">Actif local</span></div>
+<div class="agent"><div><strong>04 · Agent Paiement</strong><div class="small">Suit les paiements déclarés et exige une vérification réelle dans PayPal avant confirmation.</div></div><span class="badge warn">Vérification humaine</span></div>
+<div class="agent"><div><strong>05 · Agent Production</strong><div class="small">Suit les contenus reçus, les autorisations et les étapes de création du mini-site.</div></div><span class="badge good">Actif local</span></div>
+<div class="agent"><div><strong>06 · Agent QA & Livraison</strong><div class="small">Contrôle la checklist et bloque la livraison tant que les validations ne sont pas cochées.</div></div><span class="badge good">Actif local</span></div>
+</div>
+<div class="card" style="margin-top:12px"><h2>Règles de sécurité</h2><ul><li>Pas d'envoi automatique WhatsApp / e-mail.</li><li>Pas de fausse confirmation de paiement : vérification dans le compte PayPal requise.</li><li>Pas de publication sans accord du commerçant sur le contenu, le numéro et les visuels.</li><li>Pas de clé API ni de service payant dans cette version.</li></ul></div>
+</section>
+<section id="leads" class="panel">
+<div class="card"><h2>Ajouter un prospect</h2><form id="leadForm">
+<div class="formgrid"><div><label for="shop">Commerce *</label><input id="shop" maxlength="100" required></div><div><label for="city">Ville *</label><input id="city" maxlength="80" required></div><div><label for="sector">Secteur</label><select id="sector"><option>Alimentation</option><option>Restaurant / café</option><option>Beauté / coiffure</option><option>Mode / accessoires</option><option>Autre commerce</option></select></div><div><label for="channel">Contact autorisé</label><select id="channel"><option value="none">À vérifier</option><option value="public">Coordonnées professionnelles publiques</option><option value="consent">Consentement obtenu</option></select></div><div><label for="online">Présence en ligne</label><select id="online"><option value="weak">Faible / inexistante</option><option value="medium">Partielle</option><option value="strong">Déjà bien établie</option></select></div><div><label for="need">Besoin observé</label><select id="need"><option value="high">Besoin clair (catalogue / commandes)</option><option value="medium">Besoin possible</option><option value="low">Aucun besoin identifié</option></select></div></div>
+<label for="notes">Notes factuelles (sans données sensibles)</label><textarea id="notes" rows="2" maxlength="500"></textarea>
+<div class="actions"><button class="btn" type="submit">Enregistrer et qualifier</button></div></form></div>
+<div class="card" style="margin-top:12px"><h2>Liste des prospects</h2><div id="leadTable" class="muted">Aucun prospect enregistré.</div></div>
+</section>
+<section id="payments" class="panel">
+<div class="card"><h2>Suivi des paiements — offre pilote 199 DH / lien PayPal à 18 €</h2><p class="small">La somme indiquée est une référence commerciale ; le paiement PayPal est fixé en euros. N'enregistrez un paiement comme confirmé qu'après vérification dans le compte PayPal.</p>
+<div id="paymentTable" class="muted">Aucun paiement en attente.</div></div>
+<div class="card" style="margin-top:12px"><h2>Procédure de vérification</h2><ol><li>Ouvrir PayPal depuis son compte officiel.</li><li>Retrouver la transaction et contrôler le montant, la devise, le statut et le bénéficiaire.</li><li>Vérifier qu'elle n'est ni en attente ni annulée.</li><li>Confirmer manuellement dans cette console, puis seulement lancer la production.</li></ol><a href="https://www.paypal.com/ncp/payment/EGN3SA8A8DV7J" target="_blank" rel="noopener noreferrer">Ouvrir le lien de paiement PayPal</a></div>
+</section>
+<section id="delivery" class="panel">
+<div class="card"><h2>Production & contrôle qualité</h2><p class="small">La production n'est autorisée qu'après paiement confirmé et accord du commerçant.</p><div id="deliveryTable" class="muted">Aucun dossier de production.</div></div>
+<div class="card" style="margin-top:12px"><h2>Checklist de livraison</h2><ul><li>Nom, adresse et coordonnées validés par le commerçant.</li><li>Jusqu'à 10 produits/services et tarifs validés.</li><li>Images et textes autorisés par leur propriétaire.</li><li>Numéro WhatsApp testé avec l'accord du commerçant.</li><li>Affichage mobile et liens vérifiés.</li><li>Validation finale du commerçant avant publication.</li></ul></div>
+</section>
+<section id="backup" class="panel">
+<div class="card"><h2>Sauvegarde locale</h2><p>Les données restent dans le stockage local de ce navigateur. Elles ne sont pas synchronisées entre appareils et peuvent être perdues si les données du navigateur sont effacées.</p><div class="actions"><button class="btn" id="exportBtn">Exporter sauvegarde JSON</button><label class="btn secondary" style="display:inline-block">Importer sauvegarde JSON<input id="importFile" type="file" accept="application/json" style="display:none"></label><button class="btn danger" id="resetBtn">Effacer les données locales</button></div><p id="backupStatus" class="small" aria-live="polite"></p></div>
+</section>
+<footer>Version 0.1 • Agents déterministes, sans modèle IA externe • Aucune intégration WhatsApp, PayPal ou Netlify n'est connectée • Les actions externes nécessitent une validation explicite.</footer>
+</main>
+<script>
+const KEY='dabaexpress_autonomous_v1';
+const empty={leads:[],payments:[],deliveries:[]};
+let db=load();
+function load(){try{return {...empty,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return {...empty}}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function score(x){return (x.need==='high'?45:x.need==='medium'?25:5)+(x.online==='weak'?25:x.online==='medium'?15:5)+(x.channel==='consent'?30:x.channel==='public'?20:0)}
+function status(s){return '<span class="badge '+(s==='Confirmé'?'good':s==='À vérifier'?'warn':'')+'">'+esc(s)+'</span>'}
+function render(){
+document.getElementById('mLeads').textContent=db.leads.length;
+document.getElementById('mQualified').textContent=db.leads.filter(x=>x.score>=60).length;
+document.getElementById('mPayments').textContent=db.payments.filter(x=>x.status==='À vérifier').length;
+document.getElementById('mRevenue').textContent=db.payments.filter(x=>x.status==='Confirmé').reduce((n,x)=>n+(Number(x.amount)||0),0)+' DH';
+document.getElementById('leadTable').innerHTML=db.leads.length?'<table><thead><tr><th>Commerce</th><th>Ville</th><th>Score</th><th>Contact</th><th>Message</th><th>Action</th></tr></thead><tbody>'+db.leads.map(x=>'<tr><td><strong>'+esc(x.shop)+'</strong><br><span class="small">'+esc(x.sector)+'</span></td><td>'+esc(x.city)+'</td><td><strong>'+x.score+'/100</strong><br>'+status(x.score>=60?'Qualifié':'À approfondir')+'</td><td>'+esc(x.channelLabel)+'</td><td><button class="btn secondary" data-msg="'+x.id+'">Préparer</button></td><td><button class="btn secondary" data-pay="'+x.id+'">Suivre paiement</button> <button class="btn danger" data-del="'+x.id+'">Supprimer</button></td></tr>').join('')+'</tbody></table>':'Aucun prospect enregistré.';
+document.getElementById('paymentTable').innerHTML=db.payments.length?'<table><thead><tr><th>Commerce</th><th>Montant indicatif</th><th>Statut</th><th>Référence interne</th><th>Action</th></tr></thead><tbody>'+db.payments.map(x=>'<tr><td>'+esc(x.shop)+'</td><td>'+esc(x.amount)+' DH</td><td>'+status(x.status)+'</td><td>'+esc(x.ref||'—')+'</td><td>'+(x.status==='À vérifier'?'<button class="btn" data-confirm="'+x.id+'">Confirmer après vérification PayPal</button>':'Confirmé manuellement')+'</td></tr>').join('')+'</tbody></table>':'Aucun paiement en attente.';
+document.getElementById('deliveryTable').innerHTML=db.deliveries.length?'<table><thead><tr><th>Commerce</th><th>Étape</th><th>Accord contenu</th><th>QA</th></tr></thead><tbody>'+db.deliveries.map(x=>'<tr><td>'+esc(x.shop)+'</td><td>'+esc(x.step)+'</td><td>'+status(x.consent?'Validé':'En attente')+'</td><td>'+status(x.qa?'Validé':'En attente')+'</td></tr>').join('')+'</tbody></table>':'Aucun dossier de production.';
+}
+function draft(x){const fr='Bonjour, je vous contacte au sujet de '+x.shop+'. J’aide les commerces à présenter jusqu’à 10 produits/services sur une mini-page mobile avec demandes via WhatsApp. J’ai remarqué que votre présence en ligne pourrait être simplifiée pour faciliter les demandes. Souhaitez-vous voir une démonstration gratuite, sans engagement ?';const darija='Salam, كنواصل معاكم بخصوص '+x.shop+'. كنعاون المحلات يديرو صفحة بسيطة فالتليفون فيها المنتجات وطلبات الزبناء عبر WhatsApp. واش نقدر نوجد ليكم نموذج مجاني باش تشوفو الفكرة بلا التزام؟';return fr+'\n\n--- Darija ---\n'+darija}
+document.getElementById('leadForm').addEventListener('submit',e=>{e.preventDefault();const channel=document.getElementById('channel').value;const x={id:crypto.randomUUID(),shop:document.getElementById('shop').value.trim(),city:document.getElementById('city').value.trim(),sector:document.getElementById('sector').value,channel,channelLabel:channel==='consent'?'Consentement obtenu':channel==='public'?'Coordonnées professionnelles publiques':'À vérifier',online:document.getElementById('online').value,need:document.getElementById('need').value,notes:document.getElementById('notes').value.trim(),created:new Date().toISOString()};x.score=score(x);db.leads.unshift(x);e.target.reset();save()});
+document.addEventListener('click',e=>{
+const msg=e.target.closest('[data-msg]');if(msg){const x=db.leads.find(a=>a.id===msg.dataset.msg);const w=window.open('','_blank');if(w){w.document.write('<title>Message commercial</title><pre>'+esc(draft(x))+'</pre>');}return}
+const pay=e.target.closest('[data-pay]');if(pay){const x=db.leads.find(a=>a.id===pay.dataset.pay);db.payments.unshift({id:crypto.randomUUID(),leadId:x.id,shop:x.shop,amount:199,status:'À vérifier',ref:'',created:new Date().toISOString()});save();return}
+const del=e.target.closest('[data-del]');if(del&&confirm('Supprimer ce prospect et ses suivis associés ?')){db.leads=db.leads.filter(x=>x.id!==del.dataset.del);db.payments=db.payments.filter(x=>x.leadId!==del.dataset.del);db.deliveries=db.deliveries.filter(x=>x.leadId!==del.dataset.del);save();return}
+const conf=e.target.closest('[data-confirm]');if(conf&&confirm('As-tu vérifié la transaction dans ton compte PayPal officiel ?')){const p=db.payments.find(x=>x.id===conf.dataset.confirm);if(p){p.status='Confirmé';p.confirmedAt=new Date().toISOString();db.deliveries.unshift({id:crypto.randomUUID(),leadId:p.leadId,shop:p.shop,step:'À préparer',consent:false,qa:false});save()}return}
+});
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.panel').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))}));
+document.getElementById('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='dabaexpress-backup.json';a.click();URL.revokeObjectURL(a.href);document.getElementById('backupStatus').textContent='Sauvegarde exportée.'};
+document.getElementById('importFile').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x.leads)||!Array.isArray(x.payments)||!Array.isArray(x.deliveries))throw Error();db=x;save();document.getElementById('backupStatus').textContent='Sauvegarde importée.'}catch{document.getElementById('backupStatus').textContent='Fichier invalide : aucune donnée importée.'}};
+document.getElementById('resetBtn').onclick=()=>{if(confirm('Effacer définitivement toutes les données de ce navigateur ?')){db={...empty};save();document.getElementById('backupStatus').textContent='Données locales effacées.'}};
+render();
+</script>
+</body></html>
