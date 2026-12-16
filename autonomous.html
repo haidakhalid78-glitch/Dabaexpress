@@ -101,6 +101,7 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()
 document.getElementById('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='dabaexpress-backup.json';a.click();URL.revokeObjectURL(a.href);document.getElementById('backupStatus').textContent='Sauvegarde exportée.'};
 document.getElementById('importFile').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x.leads)||!Array.isArray(x.payments)||!Array.isArray(x.deliveries))throw Error();db=x;save();document.getElementById('backupStatus').textContent='Sauvegarde importée.'}catch{document.getElementById('backupStatus').textContent='Fichier invalide : aucune donnée importée.'}};
 document.getElementById('resetBtn').onclick=()=>{if(confirm('Effacer définitivement toutes les données de ce navigateur ?')){db={...empty};save();document.getElementById('backupStatus').textContent='Données locales effacées.'}};
+if(!localStorage.getItem('dabaexpress_sale_seeded_v1')){document.getElementById('seedSaleBtn').click();localStorage.setItem('dabaexpress_sale_seeded_v1','1');}
 render();
 </script>
 </body></html>
