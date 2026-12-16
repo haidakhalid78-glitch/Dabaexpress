@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dabaexpress-autonomous
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: false
