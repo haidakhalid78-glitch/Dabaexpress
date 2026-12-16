@@ -1,38 +1,37 @@
-# DabaExpress Autonomous — version 0.1
+# DabaExpress Autonomous — version 0.2
 
-## Objective
-A zero-cost operations console for the DabaExpress merchant mini-site offer. It coordinates six deterministic agents in one browser-based tool:
-1. Prospect intake
-2. Lead qualification (transparent rule-based score)
-3. Sales-message drafting (French and Darija)
-4. Payment follow-up (manual PayPal verification)
-5. Merchant onboarding / production checklist
-6. QA and delivery checklist
+## Objectif
+Console gratuite de suivi commercial DabaExpress, avec six modules déterministes dans un navigateur :
+1. Prospection et import des prospects de Salé
+2. Qualification avec score explicable
+3. Préparation de messages en français et darija
+4. Suivi des paiements avec contrôle PayPal manuel
+5. Préparation de la production après accord du commerçant
+6. Contrôle qualité et suivi de livraison
 
-## Current implementation
-- `/autonomous.html` is a local-first browser console.
-- Records are stored in the current browser's localStorage only.
-- JSON backup export/import is available.
-- No third-party AI model, API key, paid integration, external database, or scheduled worker is used.
-- The console does not send messages, verify payments, deploy merchant pages, or publish content.
-- It must not be used to store passwords, payment details, private customer information, or API secrets.
+## Import Salé
+Le bouton « Importer les 5 prospects de Salé » ajoute les cinq fiches initiales intégrées à la console. Les doublons par nom sont ignorés. Chaque fiche comprend les coordonnées publiques disponibles, l'adresse, le secteur et les notes de provenance. Les coordonnées doivent être revérifiées avant contact. Les prospects ne sont pas réputés intéressés et aucun message n'est envoyé.
 
-## Approval gates
-- Contact: user manually reviews and sends any message, and only contacts businesses through appropriate public professional channels or with consent.
-- Payment: user verifies the transaction in the official PayPal account before marking it confirmed.
-- Production: merchant approval of business details, phone number, product list, text, and image rights is required.
-- Delivery: QA checks and merchant sign-off are required before publication.
+## Limites et sécurité
+- Les données sont enregistrées dans le localStorage du navigateur utilisé.
+- Export JSON et import JSON sont disponibles.
+- Les scores sont indicatifs ; ils ne prouvent ni le besoin réel ni une intention d'achat.
+- Aucun message WhatsApp/e-mail n'est envoyé.
+- Aucun paiement n'est vérifié automatiquement.
+- Aucun site client n'est publié automatiquement.
+- Ne pas enregistrer de mot de passe, de donnée bancaire, de donnée privée ou de secret API.
+- Le contact doit être fait manuellement via un canal professionnel approprié, après vérification.
+- Paiement : contrôle du statut dans le compte PayPal officiel obligatoire.
+- Production : accord explicite du commerçant sur les informations, les visuels et les droits d'utilisation.
+- La console n'utilise pas de modèle IA externe, de base distante, de service payant ou de tâche planifiée.
 
-## Important limitations
-This is an operational assistant, not six independent AI agents. The scoring and message templates are deterministic. Data does not sync across browsers/devices and can be lost when browser storage is cleared. Export backups regularly. Render free web services may spin down and are not recommended for critical production workloads.
-
-## Run locally
-Node.js 20 or newer:
+## Exécution locale
+Node.js 20 ou plus récent :
 ```bash
 npm install
 npm start
-``
-Open `http://localhost:3000/autonomous.html`.
+```
+Ouvrir `http://localhost:3000/autonomous.html`.
 
-## Render deployment proposal
-The accompanying `render.yaml` proposes one free Node web service in Frankfurt. The Blueprint plan must be reviewed before approval. No paid resources or secrets are included.
+## Déploiement
+Le déploiement Render précédemment planifié est bloqué par une demande d'informations de paiement. Aucun service Render n'a été créé. Ne pas activer de ressource payante pour contourner ce blocage.
