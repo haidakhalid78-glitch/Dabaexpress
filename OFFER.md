@@ -1,51 +1,47 @@
 # Offre — DabaExpress pour commerces locaux
 
 ## Service proposé
-Installation et personnalisation d'une page de commande WhatsApp pour un commerce de proximité.
+Installation et personnalisation d'une page mobile de demande de commande reliée au WhatsApp du commerce.
 
-## Livrables possibles
-- Page mobile avec logo, couleurs et coordonnées du commerce.
-- Formulaire de demande avec articles, quantités et adresse.
-- Message WhatsApp prérempli.
-- Mini-guide pour modifier les informations du commerce.
+## Offre pilote
+**199 DH, paiement unique.** Le lien PayPal utilisé par le site est fixé à **18 EUR** ; 199 DH est un équivalent indicatif, pas une conversion garantie.
 
-## Ce que le service ne comprend pas
-- Livraison physique ou recrutement de livreurs.
-- Paiement en ligne ou gestion de caisse.
-- Stock, facturation ou confirmation automatique.
-- Garantie de commandes ou de chiffre d'affaires.
+Lien commercial : https://dabaexpress.netlify.app/business.html  
+Paiement : https://www.paypal.com/ncp/payment/EGN3SA8A8DV7J
 
-## Validation commerciale sans publicité
-1. Montrer la démo à trois commerces locaux.
-2. Demander comment ils reçoivent actuellement les commandes.
-3. Proposer une personnalisation simple et mesurable.
-4. Confirmer le périmètre et le prix avant toute réalisation.
+## Livrables inclus
+- Page mobile avec nom et couleurs du commerce.
+- Jusqu'à 10 produits ou services fournis par le commerçant.
+- Formulaire de demande et message WhatsApp prérempli.
+- Publication sur une adresse Netlify gratuite disponible.
+- Une série de corrections mineures après validation.
+
+## Exclusions
+- Livraison physique, livreurs ou gestion de stock.
+- Paiement en ligne des commandes des clients.
+- Facturation, caisse, publicité ou domaine personnalisé.
+- Maintenance continue et garantie de commandes ou de chiffre d'affaires.
+
+## Parcours de vente
+1. Demander au commerçant comment il reçoit actuellement ses commandes.
+2. Présenter la démo uniquement s'il manifeste un intérêt.
+3. Confirmer par écrit le périmètre, le numéro WhatsApp et l'autorisation d'utiliser ses photos/logo.
+4. Faire payer l'installation via le lien PayPal après accord.
+5. Vérifier le reçu PayPal dans le compte vendeur.
+6. Personnaliser, tester sur mobile avec l'accord du commerçant, puis remettre le lien.
 
 ## Avant toute vente
-- [ ] Ajouter un vrai canal de contact.
-- [ ] Obtenir l'autorisation du commerçant pour publier son numéro et son logo.
-- [ ] Tester sur Android et iPhone.
-- [ ] Définir qui répond aux commandes et assure la livraison.
-- [ ] Configurer un moyen de paiement vérifié.
+- [ ] Vérifier que le site public affiche la version actuelle.
+- [ ] Vérifier dans Netlify que le formulaire « demande-demo-dabaexpress » est détecté et reçoit les demandes.
+- [ ] Configurer séparément les notifications e-mail si souhaité.
+- [ ] Vérifier le montant et la devise du checkout PayPal.
+- [ ] Obtenir l'autorisation écrite pour publier numéro, nom, logo et visuels du commerce.
 
+## Validation terrain sans publicité
+- Interroger cinq commerces qualifiés dans une seule zone.
+- Chercher un problème concret : commandes WhatsApp désorganisées, erreurs d'articles ou difficulté à présenter les produits.
+- Ne pas envoyer de messages en masse ni prétendre garantir plus de ventes.
+- Critère de poursuite : au moins deux commerçants décrivent un problème concret et au moins un accepte le pilote payant. Sinon, revoir l'offre avant d'ajouter des fonctionnalités.
 
-## Offre pilote affichée sur la page commerçant
-
-**199 DH, paiement unique après validation du périmètre.**
-
-Inclus : personnalisation du mini-site avec nom/couleurs du commerce, jusqu'à 10 produits ou services fournis par le commerçant, formulaire et message WhatsApp, publication sur une adresse Netlify gratuite disponible, une série de corrections mineures.
-
-Exclus : domaine personnalisé, paiement en ligne, stock, livraison, publicité, maintenance continue et garantie de ventes.
-
-Page commerciale : https://dabaexpress.netlify.app/business.html (à vérifier après déploiement).
-
-Le formulaire de demande utilise Netlify Forms. Après publication, vérifier dans le tableau de bord Netlify que le formulaire « demande-demo-dabaexpress » est détecté et que les soumissions sont enregistrées. Les notifications e-mail ne sont pas configurées automatiquement.
-
-## Validation terrain — première boucle
-
-1. Présenter la démo à trois commerces indépendants (épicerie, snack/café, boutique) dans une seule ville.
-2. Demander comment ils reçoivent les commandes, combien de messages ils traitent et ce qui leur fait perdre du temps.
-3. Montrer le parcours client sur leur propre téléphone.
-4. Ne pas promettre d'augmentation des ventes ; vendre uniquement la page et le flux de demande.
-5. Faire confirmer par écrit le contenu, le numéro WhatsApp et l'autorisation d'utiliser le logo/photos avant personnalisation.
-6. Encaisser uniquement après validation du moyen de paiement et du périmètre ; aucun lien de paiement n'est encore configuré.
+## Statut honnête
+Le dépôt contient la page commerciale, la page de paiement et les formulaires Netlify. Le déploiement, la réception des formulaires, les paiements et les ventes doivent être vérifiés dans les tableaux de bord respectifs. Aucun revenu n'est confirmé par le code source seul.
