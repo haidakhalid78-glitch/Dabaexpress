@@ -8,4 +8,4 @@ services:
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /healthz
-    autoDeploy: false
+    autoDeployTrigger: off
