@@ -8,5 +8,8 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 
 app.disable('x-powered-by');
 app.get('/healthz', (_req, res) => res.json({ status: 'ok' }));
-app.get('/', (_req, res) => res.sendFile(path.join(root, 'index.html')));
+app.get(['/', '/index.html'], (_req, res) => res.sendFile(path.join(root, 'index.html')));
+app.get(['/payment.html', '/business.html'], (req, res) => {
+  res.sendFile(path.join(root, path.basename(req.path)));
+});
 app.listen(port, () => console.log(`DabaExpress running on port ${port}`));
