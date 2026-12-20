@@ -27,10 +27,10 @@ DabaExpress is a message builder, not a delivery company or marketplace. It does
 
 ## Merchant offer and lead capture
 
-A merchant-facing page is available at `/business.html`. It presents a pilot setup offer at 199 DH and includes a Netlify Forms enquiry form (`demande-demo-dabaexpress`). Form submissions are expected to appear in the Netlify project dashboard after a successful deploy with form detection enabled; this must be verified in Netlify. Email notifications are not configured by this repository.
+A merchant-facing page is available at `/business.html`. It presents a pilot setup offer at 18 EUR and includes a Netlify Forms enquiry form (`demande-demo-dabaexpress`). Form submissions are expected to appear in the Netlify project dashboard after a successful deploy with form detection enabled; this must be verified in Netlify. Email notifications are not configured by this repository.
 
-The 199 DH offer is limited to a branded single-page setup, up to 10 merchant-provided products/services, WhatsApp enquiry flow, publication on an available free Netlify subdomain, and one minor correction round. Custom domains, paid services, online payments, inventory, delivery, ads, and ongoing maintenance are excluded.
+The 18 EUR offer is limited to a branded single-page setup, up to 10 merchant-provided products/services, WhatsApp enquiry flow, publication on an available free Netlify subdomain, and one minor correction round. Custom domains, paid services, online payments, inventory, delivery, ads, and ongoing maintenance are excluded.
 
 ## Monetization status
 
-The sales page, Netlify Forms enquiry form, and PayPal checkout link are present in the repository. The installation offer is described as 199 DH with a fixed PayPal checkout amount of 18 EUR. Production deployment, form submissions, and payment receipts must be verified in their respective dashboards. Repository contents alone do not prove a live deployment, acquired merchant, sale, or received payment.
+The sales page, Netlify Forms enquiry form, and PayPal checkout link are present in the repository. The installation offer is 18 EUR with a fixed PayPal checkout amount of 18 EUR. Production deployment, form submissions, and payment receipts must be verified in their respective dashboards. Repository contents alone do not prove a live deployment, acquired merchant, sale, or received payment.
