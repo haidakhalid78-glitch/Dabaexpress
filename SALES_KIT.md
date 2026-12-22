@@ -1,7 +1,7 @@
 # DabaExpress — kit de prospection terrain
 
 ## Cible de départ
-Commerces indépendants à Salé : épiceries, snacks, cafés, boutiques de vêtements, salons et artisans. Commencer par cinq commerces maximum, en contact individuel et respectueux.
+Commerces indépendants : épiceries, snacks, cafés, boutiques de vêtements, salons et artisans. Commencer par cinq commerces maximum, en contact individuel et respectueux.
 
 ## Message français — demande d'autorisation
 Bonjour, je teste un petit service pour les commerces de proximité. Il permet à vos clients de préparer une demande claire (articles, quantités, quartier) puis de l'envoyer directement sur votre WhatsApp. Je peux vous montrer une démo gratuite en deux minutes, sans engagement. Est-ce que cela vous intéresserait ?
@@ -17,14 +17,16 @@ Bonjour, je teste un petit service pour les commerces de proximité. Il permet �
 5. واش تفضّل تشوف نموذج قبل ما تقرر؟
 
 ## Présentation de l'offre
-Installation pilote : 199 DH, paiement unique. Le paiement PayPal correspondant est fixé à 18 EUR. Inclus : page personnalisée, jusqu'à 10 produits/services fournis par le commerçant, formulaire de demande WhatsApp, publication sur un sous-domaine gratuit disponible et une série de petites corrections.
+**Installation pilote : 18 EUR, paiement unique.** Inclus : page personnalisée, jusqu'à 10 produits/services fournis par le commerçant, formulaire de demande WhatsApp, publication sur un sous-domaine gratuit disponible et une série de corrections mineures.
+
+Le paiement est effectué via le lien PayPal du site. Le prix affiché sur le site et dans le checkout doit rester 18 EUR. Ne pas ajouter d'équivalent en dirhams dans les supports de vente.
 
 Ne jamais promettre une hausse des ventes. Le service prépare des demandes ; le commerçant confirme lui-même les prix, stocks, délais et livraisons.
 
 ## Suivi des prospects
-| Commerce | Ville/quartier | Besoin confirmé | Démo autorisée | Prix accepté | Prochaine étape |
-|---|---|---|---|---|---|
-| À compléter après contact | | | | | |
+| Commerce | Ville/quartier | Contact vérifié | Besoin confirmé | Démo autorisée | Prix accepté | Prochaine étape |
+|---|---|---|---|---|---|---|
+| À compléter après contact | | | | | | |
 
 ## Règles de confiance
 - Ne pas envoyer de prospection en masse.
